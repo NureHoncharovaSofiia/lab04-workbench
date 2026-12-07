@@ -1,0 +1,9 @@
+[server]
+address = "localhost"
+maxUploadSize = 1
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#2852a0"

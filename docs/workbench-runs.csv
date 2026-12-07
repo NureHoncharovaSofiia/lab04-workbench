@@ -1,0 +1,11 @@
+﻿id,utc,kind,mode,model,seconds,calls,tokens,stop_reason,rating,saved_path
+10,2026-12-07T20:49:02+00:00,team,live,gemini-3.1-flash-lite,30.989,12,14003,max_drafts,,
+9,2026-12-07T20:47:26+00:00,team,live,gemini-3.1-flash-lite,43.331,12,13778,max_drafts,,
+8,2026-12-07T20:45:37+00:00,kb,live,gemini-3.1-flash-lite,7.479,2,1628,answered,,
+7,2026-12-07T20:44:24+00:00,kb,live,gemini-3.1-flash-lite,334.043,2,1365,answered,,
+6,2026-12-07T20:37:45+00:00,kb,live,gemini-3.1-flash-lite,35.821,2,1492,answered,,
+5,2026-12-07T20:36:04+00:00,kb,live,gemini-3.1-flash-lite,5.623,2,1469,answered,,
+4,2026-12-07T20:34:53+00:00,kb,live,gemini-3.1-flash-lite,17.066,2,1432,answered,,
+3,2026-12-07T20:33:31+00:00,kb,live,gemini-3.1-flash-lite,6.486,2,1440,answered,,
+2,2026-12-07T20:32:19+00:00,kb,live,gemini-3.1-flash-lite,7.853,2,1401,answered,,
+1,2026-12-07T20:31:06+00:00,kb,live,gemini-3.1-flash-lite,18.986,2,1304,answered,,
